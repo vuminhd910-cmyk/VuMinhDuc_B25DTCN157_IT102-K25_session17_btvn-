@@ -44,10 +44,11 @@ int main() {
 
      
     if (comparison_result == 0) {
-        printf("\nKet qua: **Gi?ng nhau**\n");
+        printf("\nKet qua: Giong nhau\n");
     } else {
-        printf("\nKet qua: **Khác nhau**\n");
+        printf("\nKet qua: Khac nhau\n");
     }
 
     return 0;
 }
+
